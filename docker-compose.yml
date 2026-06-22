@@ -1,0 +1,40 @@
+services:
+
+  mysql:
+    image: mysql:8
+    container_name: test-mysql
+    restart: always
+
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: mysqlTestDb
+      MYSQL_USER: test
+      MYSQL_PASSWORD: test
+
+    ports:
+      - "5555:3306"
+
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+
+  postgres:
+    image: postgres:16
+    container_name: test-postgres
+    restart: always
+
+    environment:
+      POSTGRES_USER: test
+      POSTGRES_PASSWORD: test
+      POSTGRES_DB: postgresTestDb
+
+    ports:
+      - "5556:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+
+  mysql_data:
+  postgres_data:

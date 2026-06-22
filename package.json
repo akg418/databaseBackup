@@ -1,0 +1,41 @@
+{
+  "name": "databaseBackup",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/archiver": "8.0.0",
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "26.0.0",
+    "@types/node-cron": "3.0.11",
+    "@types/nodemailer": "^8.0.1",
+    "@types/pg": "8.20.0",
+    "@types/unzipper": "0.10.11",
+    "tsx": "4.22.4",
+    "typescript": "5.8.3"
+  },
+  "dependencies": {
+    "archiver": "8.0.0",
+    "better-sqlite3": "12.11.1",
+    "chalk": "5.6.2",
+    "commander": "15.0.0",
+    "dotenv": "17.4.2",
+    "mongodb": "7.3.0",
+    "mysql2": "3.22.5",
+    "node-cron": "4.4.1",
+    "nodemailer": "^9.0.1",
+    "ora": "9.4.0",
+    "pg": "8.22.0",
+    "sqlite3": "6.0.1",
+    "unzipper": "0.12.5",
+    "winston": "3.19.0"
+  }
+}
